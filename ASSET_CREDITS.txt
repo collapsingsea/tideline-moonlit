@@ -1,0 +1,51 @@
+Photographic PBR textures, scanned assets and sky photography: Poly Haven (CC0), https://polyhaven.com/license
+https://polyhaven.com/a/potted_plant_02
+https://polyhaven.com/a/potted_plant_04
+https://polyhaven.com/a/modern_wooden_cabinet
+https://polyhaven.com/a/modern_arm_chair_01
+https://polyhaven.com/a/wooden_table_02
+https://polyhaven.com/a/dining_chair_02
+https://polyhaven.com/a/desk_lamp_arm_01
+https://polyhaven.com/a/ceramic_vase_02
+https://polyhaven.com/a/oak_wood_planks
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/denim_fabric
+https://polyhaven.com/a/large_floor_tiles_02
+https://polyhaven.com/a/wood_floor_deck
+https://polyhaven.com/a/coast_sand_02
+https://polyhaven.com/a/coast_land_rocks_01
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/brushed_concrete
+https://polyhaven.com/a/industrial_sunset_02_puresky
+Water normal map: procedural original. Three.js and addons: MIT.
+
+
+V5 NEW ASSETS
+
+NASA Deep Star Maps 2020
+https://svs.gsfc.nasa.gov/4851/
+NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; visualization Ernie Wright.
+Original 8K linear EXR mapped to a browser JPEG while preserving 8192 x 4096 resolution.
+
+NASA CGI Moon Kit
+https://svs.gsfc.nasa.gov/4720/
+NASA's Scientific Visualization Studio; Ernie Wright; Lunar Reconnaissance Orbiter / LROC WAC.
+2K lunar color map. NASA media usage: https://www.nasa.gov/nasa-brand-center/images-and-media/
+NASA materials follow their published media usage terms; they are not labeled CC0 here.
+
+Poly Haven photographic PBR textures, CC0
+https://polyhaven.com/a/rough_linen
+https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/a/oak_veneer_01
+https://polyhaven.com/license
+Blue linen is a recolored derivative; roughness values calibrated. Source texture dimensions are retained.
+
+Calm ocean waves — SamsterBirdies, CC0
+https://freesound.org/people/SamsterBirdies/sounds/578524/
+Light Wind 2.wav — worthahep88, CC0
+https://freesound.org/people/worthahep88/sounds/319207/
+https://creativecommons.org/publicdomain/zero/1.0/
+Public HQ preview recordings converted to seamless Ogg loops; high-pass and level calibration.
+
+Laptop, keyboard labels, sink geometry, fixtures, UI, wave geometry, shaders and water normal generation are original project work.

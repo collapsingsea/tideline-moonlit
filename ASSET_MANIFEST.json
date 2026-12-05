@@ -1,0 +1,309 @@
+{
+  "audio": {
+    "surf": {
+      "path": "v5_source\\audio\\surf.ogg",
+      "mime": "audio/ogg",
+      "title": "Calm ocean waves",
+      "author": "SamsterBirdies",
+      "source_url": "https://freesound.org/people/SamsterBirdies/sounds/578524/",
+      "download_url": "https://cdn.freesound.org/previews/578/578524_5487341-hq.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "processing": "High-pass at 45 Hz, 1.8 second cosine overlap at loop seam, loudness matched, Ogg Vorbis q5 stereo 44100 Hz",
+      "duration_seconds": 177.91015873015874,
+      "file_size": 2929500,
+      "sha256": "f6ef034d390f7539f8b9721253e1d4004ea73cbbd24e1ed2a80149d0b6af4270",
+      "peak": 0.8500000238418579,
+      "rms": 0.05169657617807388
+    },
+    "wind": {
+      "path": "v5_source\\audio\\wind.ogg",
+      "mime": "audio/ogg",
+      "title": "Light Wind 2.wav",
+      "author": "worthahep88",
+      "source_url": "https://freesound.org/people/worthahep88/sounds/319207/",
+      "download_url": "https://cdn.freesound.org/previews/319/319207_3443504-hq.mp3",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "processing": "High-pass at 45 Hz, 1.8 second cosine overlap at loop seam, loudness matched, Ogg Vorbis q5 stereo 44100 Hz",
+      "duration_seconds": 19.724013605442178,
+      "file_size": 284033,
+      "sha256": "58b12bdc7f9e01eaffda21c3ee24a4776877bfccc6607d3f955039e1543cf244",
+      "peak": 0.39135751128196716,
+      "rms": 0.0599999837577343
+    }
+  },
+  "environment": {
+    "assets": {
+      "stars": {
+        "path": "v5_source\\environment\\nasa_stars_8k.jpg",
+        "mime": "image/jpeg",
+        "source": "https://svs.gsfc.nasa.gov/4851/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/starmap_2020_8k.exr",
+        "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC; visualization Ernie Wright.",
+        "license": "NASA Media Usage Guidelines, generally no US copyright; not NASA endorsement.",
+        "processing": "8K EXR linear star radiance, monotonic shoulder 0.72*x/(1+0.72*x), sRGB JPEG 96; all 8192x4096 pixels preserved."
+      },
+      "moon": {
+        "path": "v5_source\\environment\\lroc_color_2k.jpg",
+        "mime": "image/jpeg",
+        "source": "https://svs.gsfc.nasa.gov/4720/",
+        "download": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_2k.jpg",
+        "credit": "NASA's Scientific Visualization Studio; Ernie Wright; Lunar Reconnaissance Orbiter / LROC WAC.",
+        "license": "NASA Media Usage Guidelines, generally no US copyright; not NASA endorsement.",
+        "processing": "Unchanged 2048x1024 JPEG."
+      },
+      "waterNormal": {
+        "path": "v4_source\\water_normal.png",
+        "mime": "image/png",
+        "source": "Original project procedural tiling water normal",
+        "credit": "Original procedural asset",
+        "license": "Project original"
+      },
+      "sand": {
+        "path": "v4_source\\textures\\coast_sand_02\\Diffuse.jpg",
+        "mime": "image/jpeg",
+        "source": "https://polyhaven.com/a/coast_sand_02",
+        "credit": "Poly Haven",
+        "license": "CC0"
+      }
+    },
+    "moon_direction": [
+      0.28,
+      0.25,
+      -1
+    ],
+    "moon_diameter_degrees": 0.974,
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "api": "async createNightEnvironment({scene,renderer,camera,assets,getQuality:()=>quality}); returns envMap, update(elapsedSeconds,deltaSeconds), sky,water,pool,moonDirection. Set scene.environment=env.envMap. Call update after navigation and before main renderer.render.",
+    "source_refs": [
+      "https://svs.gsfc.nasa.gov/4851/",
+      "https://svs.gsfc.nasa.gov/4720/",
+      "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    ]
+  },
+  "props": {
+    "version": 5,
+    "new_assets": [
+      {
+        "asset": "rough_linen",
+        "map": "Diffuse",
+        "file": "v5_source\\props\\rough_linen\\Diffuse.jpg",
+        "source": "https://polyhaven.com/a/rough_linen",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
+        "bytes": 3607181
+      },
+      {
+        "asset": "rough_linen",
+        "map": "nor_gl",
+        "file": "v5_source\\props\\rough_linen\\nor_gl.jpg",
+        "source": "https://polyhaven.com/a/rough_linen",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_nor_gl_2k.jpg",
+        "bytes": 3849356
+      },
+      {
+        "asset": "rough_linen",
+        "map": "Rough",
+        "file": "v5_source\\props\\rough_linen\\Rough.jpg",
+        "source": "https://polyhaven.com/a/rough_linen",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_rough_2k.jpg",
+        "bytes": 2242461,
+        "processing": "Scalar roughness calibration; original preserved as Rough_source.jpg"
+      },
+      {
+        "asset": "cotton_jersey",
+        "map": "Diffuse",
+        "file": "v5_source\\props\\cotton_jersey\\Diffuse.jpg",
+        "source": "https://polyhaven.com/a/cotton_jersey",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_diff_2k.jpg",
+        "bytes": 3009673
+      },
+      {
+        "asset": "cotton_jersey",
+        "map": "nor_gl",
+        "file": "v5_source\\props\\cotton_jersey\\nor_gl.jpg",
+        "source": "https://polyhaven.com/a/cotton_jersey",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_nor_gl_2k.jpg",
+        "bytes": 3302722
+      },
+      {
+        "asset": "cotton_jersey",
+        "map": "Rough",
+        "file": "v5_source\\props\\cotton_jersey\\Rough.jpg",
+        "source": "https://polyhaven.com/a/cotton_jersey",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cotton_jersey/cotton_jersey_rough_2k.jpg",
+        "bytes": 1746807,
+        "processing": "Scalar roughness calibration; original preserved as Rough_source.jpg"
+      },
+      {
+        "asset": "oak_veneer_01",
+        "map": "Diffuse",
+        "file": "v5_source\\props\\oak_veneer_01\\Diffuse.jpg",
+        "source": "https://polyhaven.com/a/oak_veneer_01",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_diff_2k.jpg",
+        "bytes": 2831117
+      },
+      {
+        "asset": "oak_veneer_01",
+        "map": "nor_gl",
+        "file": "v5_source\\props\\oak_veneer_01\\nor_gl.jpg",
+        "source": "https://polyhaven.com/a/oak_veneer_01",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_nor_gl_2k.jpg",
+        "bytes": 2429019
+      },
+      {
+        "asset": "oak_veneer_01",
+        "map": "Rough",
+        "file": "v5_source\\props\\oak_veneer_01\\Rough.jpg",
+        "source": "https://polyhaven.com/a/oak_veneer_01",
+        "license": "CC0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_rough_2k.jpg",
+        "bytes": 1810580,
+        "processing": "Scalar roughness calibration; original preserved as Rough_source.jpg"
+      }
+    ],
+    "license_url": "https://polyhaven.com/license",
+    "geometry": "Original detailed laptop, sink bowl, faucet, kitchen fronts and fixtures",
+    "layout": {
+      "Desk chair": {
+        "min": [
+          -2.4000000953674316,
+          -0.01500000711530447,
+          0.0
+        ],
+        "max": [
+          -1.9000000953674316,
+          0.5049999952316284,
+          0.8799999356269836
+        ]
+      },
+      "Real oak armchair": {
+        "min": [
+          1.01026451587677,
+          3.1285409927368164,
+          0.0
+        ],
+        "max": [
+          2.229735851287842,
+          4.35145902633667,
+          0.9599999785423279
+        ]
+      },
+      "Dining oak table": {
+        "min": [
+          2.3899998664855957,
+          -2.1999998092651367,
+          0.0
+        ],
+        "max": [
+          3.609999895095825,
+          -1.399999976158142,
+          0.7599999904632568
+        ]
+      },
+      "Dining chair north": {
+        "min": [
+          2.7699999809265137,
+          -1.3299999237060547,
+          0.0
+        ],
+        "max": [
+          3.2300000190734863,
+          -0.8299999833106995,
+          0.8699999451637268
+        ]
+      },
+      "Dining chair south": {
+        "min": [
+          2.7699999809265137,
+          -2.7699999809265137,
+          0.0
+        ],
+        "max": [
+          3.2300000190734863,
+          -2.2699999809265137,
+          0.8699999451637268
+        ]
+      },
+      "Writing desk": {
+        "min": [
+          -3.0399999618530273,
+          0.5449999570846558,
+          0.7049999833106995
+        ],
+        "max": [
+          -1.2600001096725464,
+          1.0950000286102295,
+          0.7750000357627869
+        ]
+      },
+      "V5 Laptop": {
+        "min": [
+          -2.322499990463257,
+          0.6884999871253967,
+          0.7749999761581421
+        ],
+        "max": [
+          -1.977500081062317,
+          0.9647737145423889,
+          1.00887131690979
+        ]
+      }
+    },
+    "lights": [
+      {
+        "name": "Desk articulated lamp",
+        "position": [
+          -2.722,
+          0.997,
+          1.303
+        ],
+        "target": [
+          -2.722,
+          0.997,
+          0.775
+        ],
+        "power": 8,
+        "size": 0.06,
+        "color": [
+          1,
+          0.68,
+          0.39
+        ]
+      },
+      {
+        "name": "Dining pendant",
+        "position": [
+          3,
+          -1.8,
+          2.04
+        ],
+        "target": [
+          3,
+          -1.8,
+          0.76
+        ],
+        "power": 32,
+        "size": 0.32,
+        "color": [
+          1,
+          0.71,
+          0.44
+        ]
+      }
+    ],
+    "derived_albedo": {
+      "file": "v5_source\\props\\linen_blue.jpg",
+      "source": "rough_linen",
+      "processing": "Muted blue dye color preserving photographed luminance microtexture"
+    }
+  }
+}
